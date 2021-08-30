@@ -1,0 +1,1 @@
+Testing writing another page. It looks like I can pick edit modes, which defaults to Markdown. I'm not sure what MediaWiki mode is.
